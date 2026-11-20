@@ -114,9 +114,9 @@ int	print_out(const char *format, int i, int count, va_list	args)
 
 	return (0);
 }*/
-# include <stdio.h>
+/*# include <stdio.h>
 int main (void)
 {
 	printf("num of printed char : %\n", ft_printf("%u\n", 2147483647));
 	ft_printf("num of printed char : %\n", ft_printf("%i\n", 2147483647));
-}
+}*/

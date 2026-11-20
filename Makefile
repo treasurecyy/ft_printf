@@ -2,7 +2,7 @@ NAME = libftprintf.a
 CC = cc
 CFLAGS = -Wall -Wextra -Werror
 
-SRCS = $(filter-out test%.c, $(wildcard *.c))
+SRCS = helpers.c helpers2.c printf.c
 
 OBJS = $(SRCS:.c=.o)
 HEADER = ft_printf.h
